@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="João Moreira">
+    <meta name="description" content="Portifolio">
+    <meta name="keywords" content="portifolio, projectos, joao, moreira, web development, desenvolvedror web">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-giJF6kkoqNQ00vy+HMDP7azOuL0xtbfIcaT9wjKHr8RbDVddVHyTfAAsrekwKmP1"crossorigin="anonymous">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://kit.fontawesome.com/3671daf9ee.js" crossorigin="anonymous"></script>
+    <script type="text/javascript" src="script/script.js"></script>
+    <title>Portifólio</title>
+</head>
+<body>
+  <section id="home" class="home">
+    <header class="header" id="home">
+      <nav class="navbar navbar-expand-lg bg-body-tertiary navbar-light">
+        <div class="container-fluid">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Contactos
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="registo.html">Regista-se</a></li>
+                  <li><a class="dropdown-item" href="localizacao.html">Localização</a></li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="sobre.html">Sobre mim</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="galeria.html">Galeria</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="preco.html">Pedido de Orçamentos</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="../index.php">Registar</a>
+              </li>
+            </ul>
+            <form class="d-flex" role="search">
+              <input class="form-control me-2" type="search" placeholder="Pesquisar" aria-label="Search">
+              <button class="btn btn-dark" type="submit">Pesquisar</button>
+            </form>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <div>
+      <h2 class="display-2" id="registo">Agendamento</h2>
+      <div class="container">
+        <form action="" method="" id="formulario" name="formulario" onsubmit="return validarFormulario(this)">
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label class="form-label">Name *</label>
+              <input type="text" class="form-control" id="nome" name="nome" required>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Idade </label>
+              <input type="text" class="form-control" id="idade" name="idade" value="">
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Email *</label>
+              <input type="email" class="form-control" id="email" name="email" value="" placeholder="nome@gmail.pt">
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Telemóvel *</label>
+              <input type="phone" class="form-control" id="telemovel" name="telemovel" value="" placeholder="999999999">
+            </div>
+          </div>
+          <fieldset class="row mb-3">
+            <legend class="col-form-label col-sm-2 pt-0">Tipo da reunião</legend>
+            <div class="col-sm-10">
+              <div class="form-check">
+                <input class="form-check-input" type="radio" name="gridRadios" id="gridRadios1" value="option1" checked>
+                <label class="form-check-label" for="gridRadios1">
+                  Presencial
+                </label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="radio" name="gridRadios" id="gridRadios2" value="option2">
+                <label class="form-check-label" for="gridRadios2">
+                  Via Teams
+                </label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="radio" name="gridRadios" id="gridRadios3" value="option3">
+                <label class="form-check-label" for="gridRadios3">
+                  Via telefónica
+                </label>
+              </div>
+              <div class="form-check disabled">
+                <input class="form-check-input" type="radio" name="gridRadios" id="gridRadios4" value="option4" disabled>
+                <label class="form-check-label" for="gridRadios4">
+                 Outro
+                </label>
+              </div>
+            </div>
+          </fieldset>
+          <div class="form-floating">
+            <textarea class="form-control textarea-control" placeholder="Leave a comment here" id="floatingTextarea"></textarea>
+            <label for="floatingTextarea">Comments</label>
+
+            (*) Os campos marcados com um asterisco são obrigatórios
+          </div>
+
+          <div class="buttondiv">
+            <button id="button">Enviar</button>
+        </div>
+        </form>
+      </div>
+    </div> 
+  </section> 
+
+
+
+  <footer class="footer">
+    <div class="social-icons">
+      <a href="https://www.facebook.com/maroon5/" target="_blank">
+        <i class="fa-brands fa-square-facebook"></i>
+      </a>
+      <a href="https://www.instagram.com/maroon5/?hl=pt" target="_blank">
+        <i class="fa-brands fa-instagram"></i>
+      </a>
+      <a href="https://www.pinterest.com/OfficialMaroon5/" target="_blank">
+        <i class="fa-brands fa-pinterest-p"></i>
+      </a>
+      <a href="https://twitter.com/maroon5" target="_blank">
+        <i class="fa-brands fa-twitter"></i>
+      </a>
+      <a href="https://www.linkedin.com/company/maroon-5/" target="_blank">
+        <i class="fa-brands fa-linkedin-in"></i>
+      </a>
+      <p>Powered by <span class="text-decoration-underline">João Moreira</span></p>
+    </div>
+  </footer> 
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta1/dist/js/bootstrap.bundle.min.js" integrity="sha384-ygbV9kiqUc6oa4msXn9868pTtWMgiQaeYH7/t7LECLbyPA2x65Kgf80OJFdroafW"crossorigin="anonymous"></script>
+</body>
+</html>
